@@ -11,8 +11,8 @@
 - Data: PostgreSQL, SQL Server, MongoDB, Redis, Kafka, RabbitMQ, Prisma, Drizzle
 - Cloud and DevOps: AWS, Azure, GCP, Docker, Kubernetes, Terraform, GitHub Actions, Vercel
 
-### Public projects
-- [**luxcarsperu**](https://github.com/ggalvezmontero/luxcarsperu): website and quote engine for a luxury car import broker. Next.js, TypeScript, Tailwind CSS, PostgreSQL. Live at [luxcars.pe](https://www.luxcars.pe).
+### Projects
+- **Lux Cars** ([luxcars.pe](https://www.luxcars.pe)): website and quote engine for a luxury car import broker (Miami–Lima). Next.js, TypeScript, Tailwind CSS, PostgreSQL. Live in production; private repository.
 - [**mini-dokploy**](https://github.com/ggalvezmontero/mini-dokploy): self-hosted deploy panel on Docker Swarm and Traefik. Next.js, tRPC, SQLite/Drizzle.
 - **Wayru**: multi-tenant SaaS ticketing platform. Next.js, PostgreSQL, Prisma. Private repository, demo on request.
 
